@@ -1,0 +1,93 @@
+/* ========================================================
+   CSS Kertaus - Tehtäväkohtaiset tyylit
+   ======================================================== */
+
+/* Vaatimus 2: Älä käytä oletusfonttia (Don't use default font) */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #2d3748;
+  background-color: #f7fafc;
+  line-height: 1.6;
+  margin: 30px auto;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+/* Otsikoiden tyylit */
+h1 {
+  color: #1a202c;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #2d3748;
+  margin-top: 30px;
+}
+
+/* Vaatimus 3: Linkin tyylit
+   - Ei oletusväriä
+   - Poista alleviivaus (text-decoration: none)
+   - Lisää hover-efekti (:hover) */
+a {
+  color: #3182ce;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+a:hover {
+  color: #e53e3e;
+  text-decoration: underline;
+}
+
+/* Vaatimus 4: Kuvan reunus ja pyöristetyt kulmat */
+img {
+  border: 3px solid #4a5568;
+  border-radius: 12px;
+  display: block;
+  margin: 15px 0;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Taulukon perusasettelu */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+th, td {
+  padding: 10px 14px;
+  border: 1px solid #cbd5e0;
+  text-align: left;
+}
+
+th {
+  background-color: #4a5568;
+  color: #ffffff;
+}
+
+/* Vaatimus 5: Joka toisella taulukon rivillä eri taustaväri */
+tbody tr:nth-child(even) {
+  background-color: #edf2f7;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+/* Vaatimus 6: Listalla ei saa olla oletusluotimerkkejä (no default bullets) */
+ul {
+  list-style-type: none; /* Poistaa oletusluotimerkit */
+  padding-left: 0;
+}
+
+ul li {
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background-color: #edf2f7;
+  border-left: 4px solid #f01da6;
+  border-radius: 4px;
+}
