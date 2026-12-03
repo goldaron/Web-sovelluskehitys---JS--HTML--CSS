@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Recap 5 - Assignment 5: Restaurant API</title>
+  <link rel="stylesheet" href="t5.css">
+  <script src="t5.js" defer></script>
+</head>
+
+<body>
+  <main class="container">
+    <h1>Student Restaurants</h1>
+    <p id="status" class="status">Loading restaurants...</p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Address</th>
+          </tr>
+        </thead>
+        <tbody id="restaurant-list">
+          <!-- Restaurants populated via AJAX -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <dialog closedby="any" aria-labelledby="restaurant-dialog-title">
+    <!-- Restaurant details and daily menu populated on click -->
+  </dialog>
+</body>
+
+</html>

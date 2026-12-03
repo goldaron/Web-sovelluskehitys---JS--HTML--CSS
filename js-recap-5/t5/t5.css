@@ -1,0 +1,180 @@
+body {
+  background-color: #f4f6f8;
+  color: #1f2933;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin-top: 0;
+  color: #102a43;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.status {
+  margin: 0.75rem 0 1.25rem;
+  color: #486581;
+}
+
+.status.error,
+.error-message {
+  background-color: #fff5f5;
+  border: 1px solid #feb2b2;
+  color: #9b2c2c;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+th {
+  background-color: #f0f4f8;
+  border-bottom: 2px solid #cbd5e0;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  color: #243b53;
+}
+
+td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.7rem 1rem;
+}
+
+.restaurant-row {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.restaurant-row:hover {
+  background-color: #ebf8ff;
+}
+
+.highlight {
+  background-color: #bee3f8;
+  font-weight: 700;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+  border: 1px solid #cbd5e0;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  max-width: 36rem;
+  width: 90%;
+  max-height: 85dvh;
+  overflow-y: auto;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.75rem;
+}
+
+.dialog-header h2 {
+  margin: 0;
+  color: #102a43;
+}
+
+.dialog-details {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.35rem 1rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.dialog-details dt {
+  font-weight: 600;
+  color: #486581;
+}
+
+.dialog-details dd {
+  margin: 0;
+}
+
+.menu-section {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.menu-section h3 {
+  margin: 0 0 0.75rem;
+  color: #243b53;
+}
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.menu-item {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 0.65rem 0.85rem;
+}
+
+.menu-item-name {
+  font-weight: 600;
+  color: #102a43;
+}
+
+.menu-item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: #486581;
+}
+
+.close-btn {
+  padding: 0.55rem 1.25rem;
+  background-color: #2b6cb0;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background-color: #2c5282;
+}
